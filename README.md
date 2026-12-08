@@ -554,35 +554,6 @@ The interface is intended to provide:
 
 ![Hospital Settings](./Captures/dashboard.png)
 
-Place the dashboard screenshot near the top of the README, immediately after the project introduction or before the feature breakdown.
-
-# 6. Screenshots Gallery
-
-A strong visual presentation helps developers understand the application before downloading or exploring the source code.
-
-Recommended screenshot collection:
-
-| Screenshot               | Recommended README location |
-| ------------------------ | --------------------------- |
-| `dashboard.png`          | Application Interface       |
-| `hospital-settings.png`  | Hospital Settings           |
-| `patient-management.png` | Patient Management          |
-| `doctor-management.png`  | Doctor Management           |
-| `appointments.png`       | Appointment Management      |
-| `operations-center.png`  | Operations Center           |
-| `ipd-management.png`     | IPD Management              |
-| `e-prescription.png`     | E-Prescription              |
-| `e-prescription-pdf.png` | E-Prescription              |
-| `pharmacy.png`           | Pharmacy                    |
-| `laboratory.png`         | Laboratory                  |
-| `radiology.png`          | Radiology                   |
-| `billing.png`            | Billing                     |
-| `billing-invoice.png`    | Billing                     |
-| `hr-payroll.png`         | HR & Payroll                |
-| `inventory.png`          | Inventory                   |
-| `emr.png`                | EMR                         |
-| `patient-workflow.png`   | Unified Hospital Workflow   |
-
 # 7. Technology Stack
 
 | Technology | Purpose                               |
@@ -591,13 +562,8 @@ Recommended screenshot collection:
 | PySide6    | Desktop graphical user interface      |
 | Qt         | Desktop UI framework                  |
 
-Add other technologies here only after confirming the actual implementation, such as the database engine, reporting libraries, PDF generation tools, and packaging framework.
-
----
 
 # 8. Project Structure
-
-The following is an illustrative structure. Update it to match the actual repository before publishing.
 
 ```text
 MEDNEXIS/
@@ -645,12 +611,14 @@ MEDNEXIS/
 - A supported desktop operating system
 - Project dependencies listed in `requirements.txt`
 
-### Clone the Repository
+### Clone the Repository or direct download window exe software in Release Section
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/MEDNEXIS.git
 cd MEDNEXIS
 ```
+After Clone
+Now unzip it
 
 ### Create a Virtual Environment
 
