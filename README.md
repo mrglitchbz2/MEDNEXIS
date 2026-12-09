@@ -614,7 +614,7 @@ MEDNEXIS/
 ### Clone the Repository or direct download window exe software in Release Section
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/MEDNEXIS.git
+git clone https://github.com/mrglitchbz2/MEDNEXIS.git
 cd MEDNEXIS
 ```
 After Clone
